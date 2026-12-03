@@ -1,5 +1,5 @@
 // src/branding/branding.rs
-// System branding / about / logo for SigmaOS, inspired by Omarchy 4.0.5
+// System branding / about / logo for SigmaOS, SigmaOS-native component
 // (`omancy-branding-about`, `omancy-show-logo`, `omancy-branding-screensaver`).
 //
 // This subsystem owns the branding *data* only. Rendering the logo to a
