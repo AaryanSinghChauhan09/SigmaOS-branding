@@ -256,13 +256,13 @@ mod tests {
         // Arrange
         let mut b = Branding::new();
         // Act
-        assert!(b.set_distro_name("Omarchy OS".to_string()));
+        assert!(b.set_distro_name("SigmaOS OS".to_string()));
         b.set_version("4.0.5".to_string());
         b.set_tagline("A tiling desktop for creators".to_string());
         // Assert
-        assert_eq!(b.distro_name(), "Omarchy OS");
+        assert_eq!(b.distro_name(), "SigmaOS OS");
         let about = b.about();
-        assert!(about.contains("Omarchy OS"));
+        assert!(about.contains("SigmaOS OS"));
         assert!(about.contains("4.0.5"));
         assert!(about.contains("A tiling desktop for creators"));
         assert!(b.is_customized());
