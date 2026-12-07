@@ -350,7 +350,7 @@ mod tests {
         let mut b = Branding::new();
         // Act
         for i in 0..MAX_LOGO_LINES {
-            assert!(b.push_logo_line(format!("l{i}")));
+            assert!(b.push_logo_line("l{i}"));
         }
         assert!(!b.push_logo_line("one too many".to_string()));
         // Assert
