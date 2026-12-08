@@ -168,4 +168,5 @@ impl Component {
     }
 }
 
+#[allow(clippy::module_inception)]
 pub mod branding;

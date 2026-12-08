@@ -94,11 +94,12 @@ impl Branding {
 
     /// Whether any branding identity has been customized (Query).
     pub fn is_customized(&self) -> bool {
-        self.version.is_empty()
-            && self.tagline.is_empty()
-            && self.logo.is_empty()
-            && self.copyright.is_empty()
-            && self.support_url.is_empty() == false
+        self.distro_name != "SigmaOS"
+            || !self.version.is_empty()
+            || !self.tagline.is_empty()
+            || !self.logo.is_empty()
+            || !self.copyright.is_empty()
+            || !self.support_url.is_empty()
     }
 
     /// Human-readable "about" summary (Query). Builds one String so callers
@@ -184,10 +185,7 @@ impl Branding {
         if lines.len() > MAX_LOGO_LINES {
             return false;
         }
-        let logo: Vec<String> = lines
-            .into_iter()
-            .map(|l| l.trim_end().to_string())
-            .collect();
+        let logo: Vec<String> = lines.into_iter().map(|l| l.trim().to_string()).collect();
         self.logo = logo;
         true
     }
@@ -197,7 +195,7 @@ impl Branding {
         if self.logo.len() >= MAX_LOGO_LINES {
             return false;
         }
-        self.logo.push(line.trim_end().to_string());
+        self.logo.push(line.trim().to_string());
         true
     }
 
