@@ -167,3 +167,5 @@ impl Component {
         Self
     }
 }
+
+pub mod branding;

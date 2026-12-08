@@ -26,8 +26,6 @@
 //     when identity is unset.
 //   * Zero-one-infinity: zero logo lines valid, one typical, many supported.
 
-#![no_std]
-
 extern crate alloc;
 
 use alloc::string::{String, ToString};
