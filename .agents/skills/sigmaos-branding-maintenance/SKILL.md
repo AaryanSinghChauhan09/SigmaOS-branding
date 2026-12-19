@@ -1,6 +1,6 @@
 ---
 name: sigmaos-branding-maintenance
-description: Maintain SigmaOS-branding (system): A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary.
+description: "Maintain SigmaOS-branding (system): A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary."
 ---
 
 # SigmaOS-branding Maintenance & Parity Skill
