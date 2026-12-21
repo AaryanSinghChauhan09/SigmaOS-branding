@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 4 source file(s), ~723 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
