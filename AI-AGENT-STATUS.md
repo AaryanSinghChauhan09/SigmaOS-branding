@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-branding
 - **Description:** A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary.
-- **Implementation:** Rust crate — 4 source file(s), ~723 LOC
+- **Implementation:** Rust — 5 source file(s), ~733 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
