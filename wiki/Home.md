@@ -4,7 +4,7 @@ A Rust library for holding and editing branding metadata: distribution name, ver
 
 ## Overview
 
-`SigmaOS-branding` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-branding` — A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
