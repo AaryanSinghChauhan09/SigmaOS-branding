@@ -3,7 +3,7 @@ name = "sigmaos_branding"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS branding component SigmaOS-native component"
+description = "A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary."
 
 [lib]
 name = "sigmaos_branding"
