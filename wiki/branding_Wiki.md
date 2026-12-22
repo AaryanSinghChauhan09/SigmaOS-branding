@@ -4,7 +4,7 @@ A Rust library for holding and editing branding metadata: distribution name, ver
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-branding`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
