@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
